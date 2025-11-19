@@ -1,0 +1,48 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomMacroPlugin1", "CustomMacroPlugin1\CustomMacroPlugin1.csproj", "{A1B2C3D4-E5F6-4A5B-8C9D-1E2F3A4B5C6D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomMacroPlugin2", "CustomMacroPlugin2\CustomMacroPlugin2.csproj", "{B2C3D4E5-F6A7-4B5C-9D1E-2F3A4B5C6D7E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomMacroPluginGamepadMixer", "CustomMacroPluginGamepadMixer\CustomMacroPluginGamepadMixer.csproj", "{C3D4E5F6-A7B8-4C5D-9E1F-3A4B5C6D7E8F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomMacroPluginTouchPadMapper", "CustomMacroPluginTouchPadMapper\CustomMacroPluginTouchPadMapper.csproj", "{D4E5F6A7-B8C9-4D5E-9F1A-4B5C6D7E8F9A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SharedLibs", "SharedLibs\SharedLibs.csproj", "{E5F6A7B8-C9D1-4E5F-9A1B-5C6D7E8F9A0B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1B2C3D4-E5F6-4A5B-8C9D-1E2F3A4B5C6D}.Debug|x64.ActiveCfg = Debug|x64
+		{A1B2C3D4-E5F6-4A5B-8C9D-1E2F3A4B5C6D}.Debug|x64.Build.0 = Debug|x64
+		{A1B2C3D4-E5F6-4A5B-8C9D-1E2F3A4B5C6D}.Release|x64.ActiveCfg = Release|x64
+		{A1B2C3D4-E5F6-4A5B-8C9D-1E2F3A4B5C6D}.Release|x64.Build.0 = Release|x64
+		{B2C3D4E5-F6A7-4B5C-9D1E-2F3A4B5C6D7E}.Debug|x64.ActiveCfg = Debug|x64
+		{B2C3D4E5-F6A7-4B5C-9D1E-2F3A4B5C6D7E}.Debug|x64.Build.0 = Debug|x64
+		{B2C3D4E5-F6A7-4B5C-9D1E-2F3A4B5C6D7E}.Release|x64.ActiveCfg = Release|x64
+		{B2C3D4E5-F6A7-4B5C-9D1E-2F3A4B5C6D7E}.Release|x64.Build.0 = Release|x64
+		{C3D4E5F6-A7B8-4C5D-9E1F-3A4B5C6D7E8F}.Debug|x64.ActiveCfg = Debug|x64
+		{C3D4E5F6-A7B8-4C5D-9E1F-3A4B5C6D7E8F}.Debug|x64.Build.0 = Debug|x64
+		{C3D4E5F6-A7B8-4C5D-9E1F-3A4B5C6D7E8F}.Release|x64.ActiveCfg = Release|x64
+		{C3D4E5F6-A7B8-4C5D-9E1F-3A4B5C6D7E8F}.Release|x64.Build.0 = Release|x64
+		{D4E5F6A7-B8C9-4D5E-9F1A-4B5C6D7E8F9A}.Debug|x64.ActiveCfg = Debug|x64
+		{D4E5F6A7-B8C9-4D5E-9F1A-4B5C6D7E8F9A}.Debug|x64.Build.0 = Debug|x64
+		{D4E5F6A7-B8C9-4D5E-9F1A-4B5C6D7E8F9A}.Release|x64.ActiveCfg = Release|x64
+		{D4E5F6A7-B8C9-4D5E-9F1A-4B5C6D7E8F9A}.Release|x64.Build.0 = Release|x64
+		{E5F6A7B8-C9D1-4E5F-9A1B-5C6D7E8F9A0B}.Debug|x64.ActiveCfg = Debug|x64
+		{E5F6A7B8-C9D1-4E5F-9A1B-5C6D7E8F9A0B}.Debug|x64.Build.0 = Debug|x64
+		{E5F6A7B8-C9D1-4E5F-9A1B-5C6D7E8F9A0B}.Release|x64.ActiveCfg = Release|x64
+		{E5F6A7B8-C9D1-4E5F-9A1B-5C6D7E8F9A0B}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F6A7B8C9-D1E2-4F5A-9B1C-6D7E8F9A0B1C}
+	EndGlobalSection
+EndGlobal

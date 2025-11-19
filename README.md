@@ -40,3 +40,23 @@ available in this source code from the COPYING file.
   *Disabling 'Enable output data' in the controller profile settings might help with latency issues, but will disable lightbar and rumble support.*
 - Disable **PlayStation Configuration Support** and
 **Xbox Configuration Support** options in Steam
+
+## Custom Macro Extension Integration
+
+Questo progetto include il sistema CustomMacroExtension per creare macro personalizzate per DS4Windows.
+
+### Come Usare le Macro
+
+1. Compila il progetto in **Release | x64**
+2. Le DLL dei plugin saranno generate automaticamente
+3. Avvia DS4Windows.exe
+4. Le macro appariranno nel pannello laterale sinistro
+
+### Progetti Macro Inclusi
+
+- **CustomMacroPlugin1**: Esempi di base (Sample0, Sample1, Sample2)
+- **CustomMacroPlugin2**: Plugin personalizzato vuoto
+- **CustomMacroPluginGamepadMixer**: Mixer per gamepad
+- **CustomMacroPluginTouchPadMapper**: Mapper per touchpad
+
+Per maggiori dettagli, consulta la documentazione in ogni progetto.
